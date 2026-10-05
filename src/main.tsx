@@ -6,7 +6,7 @@ import { createBrowserRouter, RouterProvider } from "react-router-dom"
 import "./index.css"
 import App from "./App.tsx"
 import { ThemeProvider } from "@/components/theme-provider.tsx"
-import { LandingPage } from "./pages/Landing/index.tsx"
+import { LandingPage } from "./pages/Landing/About/index.tsx"
 
 const router = createBrowserRouter([
   {

@@ -7,7 +7,7 @@ export function About() {
         <section id="experience" className="relative w-full py-16">
             {/* Section Title */}
             <div className="mb-20 text-center">
-                <h2 className="font-archivo-black font-urbanist text-4xl font-light tracking-wide text-white md:text-5xl">
+                <h2 className="font-urbanist text-4xl font-light tracking-wide text-white md:text-5xl">
                     About 
                 </h2>
             </div>
